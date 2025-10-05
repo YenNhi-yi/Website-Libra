@@ -1,0 +1,292 @@
+/* Reset mặc định */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* Toàn bộ header */
+header {
+    background-color: #fff;   /* màu nền */
+    border-bottom: 1px solid #ddd;
+    padding: 0px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Container chính */
+.fusion-header {
+    background-color: #bc8c08;   /* màu nền vàng */
+    width: 100%;
+    display: flex;               /* dùng flexbox */
+    justify-content: space-between; /* tách logo bên trái, menu bên phải */
+    align-items: center;
+    padding: 0px 10px;
+}
+.fusion-second-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+/* Logo */
+.logo img {
+    width: 120px;
+    height: auto;
+}
+
+.logo img:hover {
+    filter: brightness(1.2);
+    transform: scale(1.05);
+}
+
+/* Menu chứa search + các nút */
+.other {
+    flex:1;
+    display: flex;
+    align-items: center;
+    gap: 30px;   /* khoảng cách giữa search và các nút */
+}
+
+.other img:hover {
+    filter: drop-shadow(0 0 5px rgb(252, 250, 250));
+    transition: 0.3s ease;
+}
+
+/* Container form */
+.search {
+    display:flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    padding: 3px 8px;
+    overflow: hidden;           /* Ẩn viền thừa */
+    background: #fff;           /* Màu nền trắng */
+    flex:1;
+}
+
+/* Input */
+.search-input {
+    flex: 1;                    /* Input chiếm hết không gian còn lại */
+    padding: 6px 10px;         /* Khoảng cách trong */
+    border: none;               /* Xóa viền mặc định */
+    outline: none;              /* Xóa viền khi focus */
+    font-size: 14px;
+}
+/* Button search */
+.search-btn { 
+    position: absolute;
+    right: 288px;
+    background:transparent;        /* Màu nút (cam) */
+    border: none;               
+    cursor: pointer;
+    color: #fff;                /* Màu chữ/icon */
+    transition: 0.3s ease;
+    padding: 6px;
+}
+
+.search-btn:hover {
+    background:rgb(232, 212, 190);        /* Đổi màu khi hover */
+}
+/* Các action item: Yêu thích, Tài khoản, Giỏ hàng */
+.header-action-item {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.header-action_link {
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    gap: 5px;
+    position:relative;
+    transition: color 0.3s ease;
+}
+.header-action_link:hover {
+    color: #6b0202; /* đỏ khi hover */
+    transform: scale(1.07);
+}
+
+/* Icon */
+.box-icon img {
+    width: 24px;
+    height: 24px;
+}
+
+/* Text */
+.box-text .txtbl {
+    font-size: 14px;
+}
+.header-action_cart .box-icon {
+    position: relative; /* gốc để badge bám vào */
+}
+
+.header-action_cart .count-holder {
+    position: absolute;
+    top: -5px;   /* chỉnh khoảng cách so với icon */
+    right: 0px;
+    background: red;
+    color: #fff;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 2px 6px;
+    border-radius: 50%;  /* làm tròn */
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+.menu {
+    flex: 1;
+    display: flex;
+    justify-content: space-around;
+    gap: 40px;
+}
+
+.menu > li {
+    padding: 0;
+}
+
+.menu > li > a {
+    display: inline-block;
+    font-weight: bolder;
+    font-size: 20;
+    color: #692323;
+}
+
+.menu > li.highlight > a {
+    color: rgb(206, 76, 11);
+    font-size:26px;
+}
+
+.menu > li > a:hover {
+    color:#8d6060;
+    transform: scale(1.1);
+}
+
+#home-slide {
+  position: relative;
+  height: auto;       /* chiều cao cố định */
+  overflow: hidden;
+}
+
+.owl-carousel .item img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.owl-nav {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  transform: translateY(-50%);
+  display: flex;
+  justify-content: space-between;
+  padding: 0 20px 0 0px;
+  pointer-events: none; /* tránh đè chuột */
+}
+.owl-nav button {
+  background: transparent;
+  color: #0e0b0b;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 20px;
+  pointer-events: auto; /* click được */
+}
+
+/* Chấm tròn (dots) */
+.owl-dots {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+/* title container*/
+.title-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.title-container::before,
+.title-container::after {
+    content: "";
+    flex:0.38;
+    border-bottom: 1px solid #ccc; 
+}
+
+
+.title-container h2 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 34px;
+    font-weight: bold;
+    color: #9f2c2c; /* màu chữ nâu đỏ như ảnh */
+    margin: 0;
+}
+
+h3 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: #085b0b; /* màu chữ nâu đỏ như ảnh */
+    margin: 0;
+}
+
+
+/*content giới thiệu*/
+.notice-box {
+    margin: 20px auto;
+    justify-content: center;
+    display: flex;               /* icon + text nằm ngang */
+    background-color: #f4c542;   /* màu nền vàng */
+    width: 70%;
+    padding: 20px;               /* khoảng cách trong */
+    border-radius: 5px;          /* bo tròn nhẹ */
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #000;
+
+}
+
+.notice-icon {
+    flex-shrink: 0;              /* icon không co lại */
+    margin-right: 15px;
+    display: flex;
+    align-items: start;          /* căn icon lên đầu đoạn text */
+}
+
+.notice-icon img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;          /* bo tròn icon */
+    background: #333;            /* nền tròn đen */
+    padding: 8px;
+}
+
+.notice-content {
+    flex: 1;                     /* text chiếm hết phần còn lại */
+    text-align: center;
+}
+
+.notice-content strong {
+    font-weight: bold;
+}
