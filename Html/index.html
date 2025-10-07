@@ -1,7 +1,5 @@
 <html>
 <head>
-    <meta charset='utf-8'>
-    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
     <title>Libra - Book Lovers </title>
     <link rel='stylesheet' type='text/css' media='screen' href='../Assets/css/mainstyle.css'>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
@@ -17,55 +15,52 @@
                         <img src="../Assets/images/Libra_logo.png"/>
                     </a>
                 </div>
+                <div class="slogan">
+                    <img src="../Assets/images/slogan.png" width="700" height="auto">
+                    
+                </div>
                 <div class="other">
                     <form class="search" method="get" action="http://127.0.0.1:5500/Html/index.html">
                         <label class="search-label">
-                            <span class="screen-reader-text">Search for:</span>
                             <input type="search" name="s" class="search-input" placeholder="Search..."
                             required aria-required="true" aria-label="Search...">
                         </label>
-                        <button type="submit" class="search-btn" aria-label="search">
-                            <img src="../Assets/images/search.png" alt="search" width="25" height="25">
+                        <button type="submit" class="search-btn">
+                            <img src="../Assets/images/search.png" width="25" height="25">
                         </button>
                     </form>
                     <div class="header-action-item header-action_wishlist">
                         <!--::before -->
                         <div class="header-action_text" id="onAppWishList_btn_page" style="display: block;">
-                            <a class="header-action_link" href="#">
+                            <a class="header-action_link" href="#" aria-label="Yêu thích" title="Yêu thích">
                                 <span class="box-icon">
-                                    <img src="../Assets/images/heart.png" width="30" height="30">
+                                    <img src="../Assets/images/heart.png" alt="Yêu thích">
                                 </span>
                                 <span class="box-text">
-                                    <span class="txtbl" style="display: flex; flex-wrap: wrap;">Yêu thích</span>
+                                    <span class="txtbl" style="display: flex; flex-wrap: wrap;"></span>
                                 </span>
                             </a>
                         </div>
                     </div>   
-                    <div class="header-action-item header-action_account">
-                        <!--::before-->
-                        <div class="header-action_text">
-                            <a class="header-action_link" href="#">
-                                <span class="box-icon">
-                                    <img src="../Assets/images/user.png" width="30" height="30">
-                                </span>
-                                <span class="box-text">
-                                    <span class="txtbl">Tài khoản</span>
-                                </span>
-                            </a>
-                        </div>
-                    </div>
                     <div class="header-action-item header-action_cart">
                         <!--::before-->
                         <div class="header-action_text">
-                            <a class="header-action_link" href="#">
+                            <a class="header-action_link" href="#" aria-label="Giỏ hàng" title="Giỏ hàng">
                                 <span class="box-icon">
-                                    <img src="../Assets/images/cart.png" width="30" height="30">
+                                    <img src="../Assets/images/cart.png" alt="Giỏ hàng">
                                 </span>
                                 <span class="count-holder">
                                     <span class="count">0</span>
                                 </span>
-                                <span class="box-text">
-                                    <span class="txtbl">Giỏ hàng</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="header-action-item header-action_account">
+                        <!--::before-->
+                        <div class="header-action_text">
+                            <a class="header-action_link" href="#" arial-label="Tài khoản" title="Tài khoản">
+                                <span class="box-icon">
+                                    <img src="../Assets/images/user.png">
                                 </span>
                             </a>
                         </div>
@@ -110,34 +105,76 @@
         </div>
     </div>
     <div class="title-container"> <!--Giới Thiệu-->
-        <h2> Giới Thiệu </h2>
+        <h2> Ưu đãi & Chính sách </h2>
     </div>
     <div>
         <h3 align="center">Chào mừng bạn đến với Libra Lover – không gian dành riêng cho những người yêu sách!</h3>
     </div>
     <div class="notice-box">
-        <div class="notice-icon">
-            <img src="truck.png" alt="icon">
-        </div>
         <div class="notice-content">
-            <p>
-                Sách mới tại bổn tiệm đều <strong>SÁCH THẬT 100%</strong> mua tại Tiki/Fahasa...
-            </p>
-            <p>
-                Quý vị gần xa mua sách tại bổn tiệm sẽ được ship tận nhà qua dịch vụ của Viettel Post...
-            </p>
-            <p>
-                Đặc biệt: <strong>Đơn sách từ 200K trở lên thì bổn tiệm sẽ freeship (chỉ áp dụng khi thanh toán trước).</strong>
-            </p>
-            <p>
-                Do bổn tiệm bán sách mua vui... nên phiền lòng quý vị <strong>chuyển khoản thanh toán trước</strong>...
-            </p>
-            <p>
-                <strong>HƯỚNG DẪN MUA SÁCH:</strong> Đặt mua trực tiếp trên website hoặc <strong>inbox Messenger</strong> của bổn tiệm.
-            </p>
+            <ul>
+                <li> <img src="../Assets/images/icon/heart.png" width="30" height="30"/>
+                    <strong>Giảm 10% cho đơn hàng đầu tiên</strong>&nbsp;khi thanh toán trực tuyến qua VNPay, Momo. </li>
+                <li><img src="../Assets/images/icon/heart.png" width="30" height="30"/>
+                    Miễn phí giao hàng toàn quốc cho đơn hàng từ <strong>&nbsp;299.000đ trở lên.</strong></li>
+                <li><img src="../Assets/images/icon/heart.png" width="30" height="30"/>
+                    Dịch vụ giao nhanh trong 24 giờ tại Hà Nội và TP.HCM, đảm bảo an toàn và nguyên vẹn từng ấn phẩm. </li>
+                <li><img src="../Assets/images/icon/heart.png" width="30" height="30"/>
+                    <strong>Miễn phí đổi trả trong 7 ngày</strong>, giúp bạn an tâm chọn lựa tác phẩm yêu thích.</li>
+                <li><img src="../Assets/images/icon/heart.png" width="30" height="30"/>
+                    <strong>Chương trình tri thức nhân đôi </strong>&nbsp;– ưu đãi nhân ba: Mua 2 đầu sách: giảm 5% ; Mua 3 đầu sách: giảm 10% </li>
+                <li><img src="../Assets/images/icon/heart.png" width="30" height="30"/>
+                    <strong>HƯỚNG DẪN MUA SÁCH:</strong>&nbsp;Đặt mua trực tiếp trên website hoặc inbox Messenger của chúng tôi. </li>
+            </ul>
         </div>
     </div>
-
+    <div class="collection-title">
+        <h2> Bộ Sưu Tập </h2>
+    </div>
+    <div class="menu">
+        <ul class="book-collection">
+            <li>
+                <a href="#">
+                    <img src="../Assets/images/book/BST/1.png" alt="Hoa cúc xanh">
+                    <p>Hoa cúc xanh</p>
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <img src="../Assets/images/book/BST/2.png" alt="Bàn về sự chậm rãi">
+                    <p>Bàn về sự chậm rãi</p>
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <img src="../Assets/images/book/BST/3.png" alt="Cô bé nhìn mưa">
+                    <p>Cô bé nhìn mưa</p>
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <img src="../Assets/images/book/BST/4.png" alt="Truy đuổi khói tuyết">
+                    <p>Truy đuổi khói tuyết</p>
+                </a>
+            </li>
+            <li>
+                <a href="#">
+                    <img src="../Assets/images/book/BSt/5.png" alt="Trước khi trở thành quái vật">
+                    <p>Trước khi trở thành quái vật</p>
+                </a>
+            </li>
+        </ul>
+    </div>
+    <div class="title-container"> <!--Giới Thiệu-->
+        <h2>Về chúng tôi</h2>
+    </div>
+    <div class="about-box">
+        <div class="notice-content">
+            <p>Libra là không gian dành cho những người trân quý sách – nơi những cuốn sách cũ, sách hiếm được tìm thấy, chia sẻ và sống lại trong tay những người yêu chúng.</p>
+            <p>Chúng tôi mong muốn tạo nên một cộng đồng kết nối người đọc và người bán, nơi mỗi cuốn sách đều mang trong mình giá trị và câu chuyện riêng.Tại Libra, bạn có thể mua bán, trao đổi, đấu giá và trò chuyện cùng những tâm hồn đồng điệu, cùng nhau gìn giữ và lan tỏa tình yêu với tri thức.</p>
+            <h4>Libra – Nơi những cuốn sách cũ kể lại hành trình mới.</h4>
+        </div>
+    </div>
 
 
     <!-- Thư viện JS -->
