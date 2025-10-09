@@ -4,6 +4,14 @@
     font-weight: bold;
     font-style: normal;
 }
+
+@font-face {
+    font-family: 'SourceSansPro';
+    src: url('../font/SourceSansPro-Regular.otf') format('opentype');
+    font-weight: normal;
+    font-style: normal;
+}
+
 /* Reset mặc định */
 * {
     margin: 0px;
@@ -171,8 +179,8 @@ header {
 }
 
 .menu > li.highlight > a {
-    color: #8b3a2b;                     /* Đỏ đất vintage */
-    font-size: 30px;
+    color: #9e4030;                     /* Đỏ đất vintage */
+    font-size: 33px;
     font-weight: bold;
     padding: 4px 14px;
     border-radius: 99px;
@@ -187,7 +195,7 @@ header {
 .menu > li.highlight > a:hover {
     color: #fff8e7;                     /* Trắng ngà ấm */
     background: linear-gradient(135deg, #c47a41, #a35d2b); /* Cam gạch pha nâu */
-    box-shadow: 0 0 15px 4px rgba(236, 198, 171, 0.5);
+    box-shadow: 0 0 15px 4px rgba(219, 208, 199, 0.5);
     transform: scale(1.07);
 }
 
@@ -198,7 +206,7 @@ header {
 
 @keyframes pulse {
     0% { transform: scale(1); }
-    50% { transform: scale(1.05); }
+    50% { transform: scale(1.15); }
     100% { transform: scale(1); }
 }
 
@@ -466,4 +474,117 @@ h3 {
     opacity: 0.6;
     pointer-events: none;
     z-index:-1;
+}
+
+/* ======================= Footer ======================= */
+
+.footer {
+  position: relative;
+  background-color: #6a5a4a;
+  overflow: hidden; /* tránh tràn ảnh */
+  padding: 20px 40px;
+  margin: 20px;
+  color:#000000;
+}
+
+.footer::before {
+  content: "";
+  position: absolute;
+  inset: 0; /* phủ toàn footer */
+  background: url("../images/Libra_logo.png") no-repeat center/220px;
+  opacity: 0.2; /* Độ mờ ảnh (0 = trong suốt, 1 = rõ nét) */
+  z-index: 0;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 50px;
+  position: relative;
+  z-index: 1; /* Giữ nội dung nằm trên ảnh nền */
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 250px;
+}
+
+.footer-title {
+  color: #3c2203;
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 6px;
+  filter: drop-shadow(1px 1px 1px rgb(146, 119, 106));
+}
+
+.footer-subtitle {
+  font-size: 14px;
+  color: #7a5a3a;
+  margin-bottom: 12px;
+}
+
+.footer-column p {
+  display: flex;
+  align-items: center; /* căn icon và chữ cùng hàng dọc */
+  gap: 10px;           /* tạo khoảng cách giữa ảnh và chữ */
+  margin-bottom: 6px;  /* tạo khoảng cách giữa các dòng */
+}
+
+.footer-column p img {
+  flex-shrink: 0; /* giúp icon không bị co lại khi chữ dài */
+}
+
+.footer-heading {
+  color: #3c2203;
+  font-weight: bold;
+  margin-bottom: 8px;
+  text-align: center;
+  filter: drop-shadow(1px 1px 1px rgb(146, 119, 106));
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-column ul li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+  gap: 10px;
+  text-align: center;
+}
+
+.footer-column a {
+  color: #000000;
+  text-decoration: none;
+}
+
+.footer-column a:hover {
+  color: #b19a80;
+}
+
+.footer-column ul li img {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  opacity: 0.9;
+  padding: 10px;
+  margin: 10px;
+}
+.payment-methods img {
+  width: 130px;
+  margin-right: 10px;
+  vertical-align: middle;
+  transition: transform 0.3s ease;
+  filter: drop-shadow(2px 4px 6px rgba(0, 0, 0, 0.4));
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
 }
